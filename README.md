@@ -3,6 +3,10 @@
 Open-source **Bayer 2x2 ordered dither & CRT scanline PNG renderer** (Python 3.9+ stdlib only).
 Zero external dependencies, zero generative AI art, zero third-party hardware/software trademarks.
 
+<p align="center">
+  <strong><a href="https://hocheung5.gumroad.com/l/crt-scanline-dither-postfx-studio/LAUNCH" target="_blank" rel="noopener">&#9654; Get CRT &amp; Dither Post-FX Pro Studio — $4.99 w/ LAUNCH (Reg. $6.99)</a></strong>
+</p>
+
 ## Included
 
 * `png_io.py` — zero-dep 8-bit PNG reader/writer
