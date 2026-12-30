@@ -4,7 +4,7 @@ Open-source **Bayer 2x2 ordered dither & CRT scanline PNG renderer** (Python 3.9
 Zero external dependencies, zero generative AI art, zero third-party hardware/software trademarks.
 
 <p align="center">
-  <strong><a href="https://hocheung5.gumroad.com/l/crt-scanline-dither-postfx-studio/LAUNCH" target="_blank" rel="noopener">&#9654; Get CRT &amp; Dither Post-FX Pro Studio — $4.99 w/ LAUNCH (Reg. $6.99)</a></strong>
+  <strong><a href="https://hocheung5.gumroad.com/l/crt-scanline-dither-postfx-studio" target="_blank" rel="noopener">&#9654; Get CRT &amp; Dither Post-FX Pro Studio — $1.99 One-Time</a></strong>
 </p>
 
 ## Included
@@ -24,7 +24,7 @@ python3 crt_lite.py render samples/harbor_beacon.png --out out/dithered.png --di
 ## Upgrade to Pro
 
 * **Free Browser Studio**: drag-drop PNGs, split compare, live `bayer2x2` + scanlines preview & PNG download
-* **Pro Studio (12 presets, 8 palettes, custom `.hex`/`.gpl`, Bayer `4x4`/`8x8` + Halftone, batch CLI, Godot 4 `.gdshader` & Unity URP `.shader`)**: [Get Pro — $4.99 w/ code LAUNCH (Reg. $6.99)](https://hocheung5.gumroad.com/l/crt-scanline-dither-postfx-studio/LAUNCH)
+* **Pro Studio (12 presets, 8 palettes, custom `.hex`/`.gpl`, Bayer `4x4`/`8x8` + Halftone, batch CLI, Godot 4 `.gdshader` & Unity URP `.shader`)**: [Get Pro — $1.99 One-Time](https://hocheung5.gumroad.com/l/crt-scanline-dither-postfx-studio)
 
 ## Honest scope
 
